@@ -100,15 +100,15 @@
 <br>
 
 <p align="center">
-  <a href="LINKEDIN" target="_blank">
+  <a href="https://www.linkedin.com/in/miguel-cordova7/" target="_blank">
     <img src="https://skillicons.dev/icons?i=linkedin" alt="linkedin" height="50">
   </a>
   &nbsp;
-  <a href="DISCORD" target="_blank">
+  <a href="https://discord.com/users/666319942148161546" target="_blank">
     <img src="https://skillicons.dev/icons?i=discord" alt="discord" height="50">
   </a>
   &nbsp;
-  <a href="CORREO@gmail.com" target="_blank"">
+  <a href="mailto:miguel.cordova.rs@gmail.com" target="_blank"">
     <img src="https://www.svgrepo.com/show/349378/gmail.svg" alt="gmail" height="50">
   </a>
 </p>
