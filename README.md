@@ -1,7 +1,12 @@
 
 ![Miguel Cordova - Backend Dev](https://github.com/user-attachments/assets/2212f506-1681-40e9-83cc-e8925e2f524e)
 
-![](https://komarev.com/ghpvc/?username=mrpeak-1&style=plastic)
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=mrpeak-1&style=plastic" alt="Profile views" valign="middle" />
+  <a href="https://james-portfolio-two-weld.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/PORTAFOLIO-007BFF?style=plastic&logo=vercel" alt="PORTAFOLIO" valign="middle" />
+  </a>
+</p>
 
 <p align="center">
   <em>
@@ -24,6 +29,14 @@
   <img src="https://techstack-generator.vercel.app/java-icon.svg" alt="icon" width="65" height="65" />
   <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="icon" width="65" height="65" />
 </div>
+
+<br>
+
+<p align="center">
+  <a href="https://james-portfolio-two-weld.vercel.app//" target="_blank">
+    <img src="https://img.shields.io/badge/PORTAFOLIO-007BFF?style=for-the-badge&logo=vercel" alt="portfolio">
+  </a>
+</p>
 
 <br>
 
