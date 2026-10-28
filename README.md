@@ -1,5 +1,5 @@
 
-![Miguel Cordova - Backend Dev](https://github.com/user-attachments/assets/2212f506-1681-40e9-83cc-e8925e2f524e)
+![Miguel Cordova - Backend Dev](https://github.com/miguel-cordova7/miguel-cordova7/blob/main/assets/BANNER.png?raw=true)
 
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=mrpeak-1&style=plastic" alt="Profile views" valign="middle" />
